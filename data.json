@@ -1,0 +1,364 @@
+{
+  "adminRoleId": "1464163329709834240",
+  "policeRoleId": "1464163418406912056",
+  "serverGuildId": "1463992545850949849",
+  "whitelistWebhookUrl": "",
+  "jobsWebhookUrl": "",
+  "whitelistOpen": true,
+  "policeRanks": [
+    {
+      "id": "1",
+      "code": "PODu-fO3dZ",
+      "rank": "Sergeant",
+      "car": ""
+    },
+    {
+      "id": "2",
+      "code": "LXgczCBsEW",
+      "rank": "Senior Officer",
+      "car": ""
+    },
+    {
+      "id": "3",
+      "code": "U7diIQSFtF",
+      "rank": "Officer III",
+      "car": ""
+    },
+    {
+      "id": "4",
+      "code": "nwmMgJzZNs",
+      "rank": "Officer II",
+      "car": ""
+    },
+    {
+      "id": "5",
+      "code": "Z-8wKqoM_-",
+      "rank": "Officer I",
+      "car": ""
+    },
+    {
+      "id": "6",
+      "code": "5DsDx24Jyx",
+      "rank": "Solo Cadet",
+      "car": ""
+    },
+    {
+      "id": "7",
+      "code": "nibxt_WN6P",
+      "rank": "Cadet",
+      "car": ""
+    }
+  ],
+  "rules": [
+    {
+      "id": "1",
+      "arTitle": "1. 🎭 تقمّص الشخصية أولاً (RP جاد)",
+      "enTitle": "1. 🎭 Roleplay First (Serious RP)",
+      "arDesc": "يجب أن تتصرف وكأن شخصيتك حقيقية. ابقَ داخل شخصيتك طوال الوقت. لا تكسر أجواء التقمص من أجل المزاح أو التخريب. فكّر بشكل واقعي (الخوف، الألم، والعواقب لها أهمية).",
+      "enDesc": "Act as if your character is real. Stay in character at all times. Don't break RP for joking or trolling. Think realistically (fear, pain, and consequences matter)."
+    },
+    {
+      "id": "2",
+      "arTitle": "2. 🚫 ممنوع RDM (القتل العشوائي)",
+      "enTitle": "2. 🚫 No RDM (Random Deathmatch)",
+      "arDesc": "لا يمكنك قتل أي شخص بدون سبب منطقي داخل الـRP. ممنوع إطلاق النار فقط لأنك تريد ذلك.",
+      "enDesc": "You cannot kill anyone without a logical RP reason. No shooting just because you want to."
+    },
+    {
+      "id": "3",
+      "arTitle": "3. 🚗 ممنوع VDM (القتل بالمركبات)",
+      "enTitle": "3. 🚗 No VDM (Vehicle Deathmatch)",
+      "arDesc": "استخدام المركبات لدهس الناس عمدًا ممنوع. السيارات ليست أسلحة إلا إذا كان الـRP يبرر ذلك.",
+      "enDesc": "Using vehicles to intentionally run over people is prohibited. Cars are not weapons unless RP justifies it."
+    },
+    {
+      "id": "4",
+      "arTitle": "4. 🧠 ممنوع Metagaming",
+      "enTitle": "4. 🧠 No Metagaming",
+      "arDesc": "لا تستخدم معلومات خارج اللعبة لا يمكن لشخصيتك معرفتها أمثلة: مشاهدة البثوث لمعرفة أماكن اللاعبين، استخدام معلومات الديسكورد داخل اللعبة.",
+      "enDesc": "Do not use out-of-character information your character wouldn't know. Examples: stream sniping, using Discord info in-game."
+    },
+    {
+      "id": "5",
+      "arTitle": "5. 💪 ممنوع Powergaming",
+      "enTitle": "5. 💪 No Powergaming",
+      "arDesc": "لا تفرض أفعال غير واقعية على الآخرين. لا تتصرف وكأنك لا تُقهر أو خارق للطبيعة. مثال: “يتم تقييدك فورًا ولا تستطيع الرد” → هذا غير مسموح.",
+      "enDesc": "Do not force unrealistic actions on others. Don't act invincible or supernatural. Example: 'You are tied up immediately and cannot respond' → Not allowed."
+    },
+    {
+      "id": "6",
+      "arTitle": "6. 🩸 الخوف داخل الـRP (Fear RP)",
+      "enTitle": "6. 🩸 Fear RP",
+      "arDesc": "يجب أن تخاف شخصيتك من الموت والإصابات الخطيرة. إذا وجّه أحدهم سلاحًا نحوك، يجب أن تتصرف بشكل واقعي.",
+      "enDesc": "Your character must fear death and serious injuries. If someone points a gun at you, act realistically."
+    },
+    {
+      "id": "7",
+      "arTitle": "7. 🔁 ممنوع Fail RP",
+      "enTitle": "7. 🔁 No Fail RP",
+      "arDesc": "تجنب التصرفات غير الواقعية التي تكسر أجواء التقمص أمثلة: التحدث بشكل طبيعي بعد التعرّض لإطلاق نار. القيام بحركات باركور في مواقف جادة وخطيرة.",
+      "enDesc": "Avoid unrealistic actions that break RP. Examples: talking normally after being shot, doing parkour in serious/dangerous situations."
+    },
+    {
+      "id": "8",
+      "arTitle": "8. 🔫 ممنوع الإجرام العشوائي المتكرر",
+      "enTitle": "8. 🔫 No Random/Repeated Crime",
+      "arDesc": "لا تقم بالسرقة أو القتل أو الخطف بشكل متكرر بدون بناء قصة أو سبب داخل الـRP. يجب أن تكون الجرائم مرتبطة بسياق وتطور في الـRP.",
+      "enDesc": "Don't rob, kill, or kidnap repeatedly without RP context or build-up. Crimes must have a story and progression."
+    },
+    {
+      "id": "9",
+      "arTitle": "9. 🎧 قوانين الصوت والتواصل",
+      "enTitle": "9. 🎧 Voice & Communication Rules",
+      "arDesc": "استخدم الصوت داخل اللعبة بشكل صحيح (إذا كان السيرفر يطلب ذلك). ممنوع الإزعاج، إساءة استخدام المايك، أو الجدال خارج الشخصية باستخدام صوت الشخصية.",
+      "enDesc": "Use in-game voice properly. No mic spam, abuse, or out-of-character arguing using your character's voice."
+    },
+    {
+      "id": "10",
+      "arTitle": "10. 🚓 احترام أدوار خدمات الطوارئ",
+      "enTitle": "10. 🚓 Respect Emergency Services",
+      "arDesc": "يجب التعامل بجدية مع الشرطة، الإسعاف، والميكانيكيين داخل الـRP. ممنوع التخريب عليهم أو تجاهل دورهم.",
+      "enDesc": "Treat Police, EMS, and Mechanics seriously in RP. Do not troll or ignore their roles."
+    },
+    {
+      "id": "11",
+      "arTitle": "11. 🧾 قوانين الشخصيات",
+      "enTitle": "11. 🧾 Character Rules",
+      "arDesc": "ممنوع استخدام أسماء أو هويات غير واقعية. ممنوع تقليد المشاهير أو الإداريين الحقيقيين. يجب الالتزام بقصة السيرفر وقوانين الخلفية الخاصة به.",
+      "enDesc": "No unrealistic names or identities. No impersonating real celebrities or admins. Must follow server lore."
+    },
+    {
+      "id": "12",
+      "arTitle": "12. 🔒 ممنوع الاستغلال أو الغش",
+      "enTitle": "12. 🔒 No Exploits or Cheats",
+      "arDesc": "ممنوع استخدام المودات، الهاكات، أو استغلال الأخطاء. ممنوع استخدام الجليتشات للحصول على أفضلية.",
+      "enDesc": "No mods, hacks, or bug abuse. No glitching to gain an advantage."
+    },
+    {
+      "id": "13",
+      "arTitle": "13. 🤝 احترام اللاعبين والإدارة",
+      "enTitle": "13. 🤝 Respect Players & Staff",
+      "arDesc": "اتبع تعليمات الإداريين. ممنوع التحرش، العنصرية، أو التخريب على اللاعبين.",
+      "enDesc": "Follow admin instructions. No harassment, racism, or trolling players."
+    }
+  ],
+  "jobs": [
+    {
+      "id": "police",
+      "name": "Police",
+      "icon": "👮",
+      "arDesc": "التقديم على وظيفة الشرطة للحفاظ على الأمن.",
+      "enDesc": "Apply for the police department to maintain security.",
+      "isOpen": true
+    },
+    {
+      "id": "ems",
+      "name": "EMS",
+      "icon": "🚑",
+      "arDesc": "التقديم على الإسعاف لإنقاذ الأرواح.",
+      "enDesc": "Apply for EMS to save lives.",
+      "isOpen": true
+    },
+    {
+      "id": "mechanic",
+      "name": "Mechanic",
+      "icon": "🔧",
+      "arDesc": "التقديم على الميكانيك لإصلاح السيارات.",
+      "enDesc": "Apply for Mechanic to repair cars.",
+      "isOpen": true
+    },
+    {
+      "id": "cardealer",
+      "name": "Car Dealer",
+      "icon": "🚗",
+      "arDesc": "معرض السيارات.",
+      "enDesc": "Car dealership.",
+      "isOpen": false
+    },
+    {
+      "id": "taxi",
+      "name": "Taxi",
+      "icon": "Taxi",
+      "arDesc": "شركة سيارات الأجرة.",
+      "enDesc": "Taxi company.",
+      "isOpen": false
+    },
+    {
+      "id": "realestate",
+      "name": "RealEstate",
+      "icon": "🏠",
+      "arDesc": "شركة العقارات.",
+      "enDesc": "Real Estate company.",
+      "isOpen": true
+    },
+    {
+      "id": "burgershot",
+      "name": "BurgerShot",
+      "icon": "🍔",
+      "arDesc": "مطعم برجر شوت.",
+      "enDesc": "BurgerShot restaurant.",
+      "isOpen": false
+    },
+    {
+      "id": "bahamas",
+      "name": "Bahamas",
+      "icon": "🍷",
+      "arDesc": "نادي باهاماس.",
+      "enDesc": "Bahamas club.",
+      "isOpen": false
+    },
+    {
+      "id": "catcoffe",
+      "name": "Cat Coffe",
+      "icon": "🧁",
+      "arDesc": "مقهى القطط.",
+      "enDesc": "Cat Coffe.",
+      "isOpen": true
+    },
+    {
+      "id": "justice",
+      "name": "Justice",
+      "icon": "⚖️",
+      "arDesc": "وزارة العدل والقضاء.",
+      "enDesc": "Ministry of Justice.",
+      "isOpen": false
+    },
+    {
+      "id": "notary",
+      "name": "Notary",
+      "icon": "📜",
+      "arDesc": "كاتب العدل.",
+      "enDesc": "Notary.",
+      "isOpen": true
+    },
+    {
+      "id": "cosanostra",
+      "name": "Cosa Nostra",
+      "icon": "⬛",
+      "arDesc": "عصابة المافيا.",
+      "enDesc": "Mafia.",
+      "isOpen": true,
+      "isGang": true,
+      "color": "#555"
+    },
+    {
+      "id": "ballas",
+      "name": "Ballas",
+      "icon": "🟪",
+      "arDesc": "عصابة البالاس.",
+      "enDesc": "Ballas gang.",
+      "isOpen": true,
+      "isGang": true,
+      "color": "#800080"
+    },
+    {
+      "id": "families",
+      "name": "Families",
+      "icon": "🟩",
+      "arDesc": "عصابة الفاميليز.",
+      "enDesc": "Families gang.",
+      "isOpen": true,
+      "isGang": true,
+      "color": "#008000"
+    },
+    {
+      "id": "bloods",
+      "name": "Bloods",
+      "icon": "🟥",
+      "arDesc": "عصابة البلدز.",
+      "enDesc": "Bloods gang.",
+      "isOpen": true,
+      "isGang": true,
+      "color": "#ff0000"
+    }
+  ],
+  "questions": [
+    {
+      "id": "wl_rdm",
+      "arTitle": "اشرح مصطلح RDM مع إعطاء مثال.",
+      "enTitle": "Explain RDM with an example."
+    },
+    {
+      "id": "wl_vdm",
+      "arTitle": "اشرح مصطلح VDM مع إعطاء مثال.",
+      "enTitle": "Explain VDM with an example."
+    },
+    {
+      "id": "wl_scen1",
+      "arTitle": "سيناريو: وجدت شخصاً مصاباً في الشارع، ماذا تفعل؟",
+      "enTitle": "Scenario: You found an injured person, what do you do?"
+    },
+    {
+      "id": "wl_scen2",
+      "arTitle": "سيناريو: شخص رفع عليك سلاح وقال لك 'ارفع يدك'، ماذا تفعل؟ (Fear RP)",
+      "enTitle": "Scenario: Someone points a gun at you and says 'Hands up', what do you do?"
+    },
+    {
+      "id": "wl_scen3",
+      "arTitle": "سيناريو: انقلبت سيارتك عدة مرات، ماذا تفعل بعد ذلك؟",
+      "enTitle": "Scenario: Your car flipped multiple times, what do you do next?"
+    },
+    {
+      "id": "wl_scen4",
+      "arTitle": "إذا حدث خلاف بينك وبين شخص خارج اللعبة (OOC) أثناء الرول بلاي، كيف تتصرف؟",
+      "enTitle": "If you have an OOC conflict during RP, how do you handle it?"
+    }
+  ],
+  "terms": [
+    {
+      "id": "1",
+      "name": "🎙️ الحنجرة",
+      "meaning": "ميكروفون"
+    },
+    {
+      "id": "2",
+      "name": "⌨️ العضلة",
+      "meaning": "لوحة مفاتيح"
+    },
+    {
+      "id": "3",
+      "name": "🪄 السحر الأسود",
+      "meaning": "غليتش"
+    },
+    {
+      "id": "4",
+      "name": "🆔 الأيدي الخاصة بك",
+      "meaning": "CCP (ID)"
+    },
+    {
+      "id": "5",
+      "name": "🔌 نفصل مخلي",
+      "meaning": "Déconnecter"
+    },
+    {
+      "id": "6",
+      "name": "📻 الراديو الكبير",
+      "meaning": "Discord"
+    },
+    {
+      "id": "7",
+      "name": "💢 صداع",
+      "meaning": "Lag"
+    },
+    {
+      "id": "8",
+      "name": "🐢 سلحفاة",
+      "meaning": "Connexion"
+    },
+    {
+      "id": "9",
+      "name": "🏙️ المدينة",
+      "meaning": "سيرفر"
+    },
+    {
+      "id": "10",
+      "name": "🌪️ إعصار",
+      "meaning": "Restart Server"
+    },
+    {
+      "id": "11",
+      "name": "🧠 راني مع مخي",
+      "meaning": "AFK"
+    }
+  ]
+}
